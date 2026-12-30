@@ -31,3 +31,8 @@ git submodule update --remote --recursive
 
 git submodule foreach 'git switch main'
 git submodule foreach 'git pull origin main'
+
+## Git pull
+
+git pull
+git submodule update --init --recursive
