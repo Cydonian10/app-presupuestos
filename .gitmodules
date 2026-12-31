@@ -1,6 +1,9 @@
 [submodule "front-presupuestos"]
 	path = front-presupuestos
 	url = git@github.com:Cydonian10/front-presupuestos.git
+	branch = main
+
 [submodule "ApiPresupuestos"]
 	path = ApiPresupuestos
 	url = git@github.com:Cydonian10/api-presupuestos.git
+	branch = main
